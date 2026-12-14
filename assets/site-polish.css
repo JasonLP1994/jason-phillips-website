@@ -1089,3 +1089,28 @@ body.pe-motion-v2 main,body.pe-motion-v2 header,body.pe-motion-v2 footer,body.pe
  .article-shell .article .example,.article-shell .article .compare{overflow-wrap:anywhere}
 }
 @media(prefers-reduced-motion:reduce){.article-shell .article *{scroll-behavior:auto}}
+
+
+/* 2027 — six-stage Phillips English learning cycle */
+.pe-method--journey h2{font-size:clamp(44px,5.9vw,82px)}
+.pe-method-steps{gap:16px}
+.pe-method-step-surface{min-height:174px;padding-top:24px;padding-bottom:25px}
+.pe-method-principle{
+  max-width:390px;
+  margin:22px 0 0;
+  padding:0 0 0 16px;
+  border-left:2px solid rgba(139,217,231,.65);
+  color:#d6e8ed;
+  font-size:14px;
+  line-height:1.8;
+  font-style:italic;
+}
+@media(max-width:740px){
+  .pe-method--journey h2{font-size:clamp(38px,8.5vw,58px)}
+  .pe-method-principle{max-width:560px;margin-top:18px}
+}
+@media(max-width:520px){
+  .pe-method--journey h2{font-size:clamp(34px,9.2vw,48px)}
+  .pe-method-step-surface{padding-top:20px;padding-bottom:22px}
+  .pe-method-principle{font-size:13px;line-height:1.7}
+}
