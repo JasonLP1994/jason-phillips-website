@@ -913,6 +913,10 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/links",
+      "destination": "/links.html"
+    },
+    {
       "source": "/es",
       "destination": "/es/index.html"
     },
